@@ -1,0 +1,37 @@
+[
+  {
+    "tr": "Bütün cihazların durumu tek sayfada görünür, sorunlu olanlar en üste çıkar.",
+    "en": "The state of every device is on one page, and the ones with problems come first.",
+    "yap": [["dur", 700], ["uzerine", "[data-testid='fleet-metric-device_offline']"], ["dur", 900], ["uzerine", "[data-testid^='fleet-device-row-']"], ["dur", 1300]]
+  },
+  {
+    "tr": "Tek tıkla yalnızca veri akışında boşluk olan cihazlar kalır.",
+    "en": "One click keeps only the devices with a gap in their data.",
+    "yap": [["tik", "[data-testid='breakdown-chip-bulk_data_gap']"], ["dur", 900], ["uzerine", "[data-testid='fleet-device-row-os::02C30E-02C30EA7304D']"], ["dur", 500], ["tik", "[data-testid='fleet-device-row-os::02C30E-02C30EA7304D']"]]
+  },
+  {
+    "tr": "Her çubuk iki rapor arasındaki süredir, uzun olan cihazın 42 dakika sustuğunu gösterir.",
+    "en": "Each bar is the time between two reports, and the tall one shows 42 minutes of silence.",
+    "yap": [["kaydir", "[data-testid='timeline-chart-container']"], ["dur", 700], ["uzerine", "[data-testid='timeline-chart-container'] .recharts-bar-rectangle path[fill-opacity='0.55'][height^='120.4']"], ["dur", 2200]]
+  },
+  {
+    "tr": "Aşağıdaki grafik her Wi-Fi bandının son altı saatte ne kadar dolu olduğunu gösterir.",
+    "en": "The chart further down shows how busy each Wi-Fi band was over the last six hours.",
+    "yap": [["kaydir", "[data-testid='radio-airtime-chart-2']"], ["dur", 300], ["uzerine", "[data-testid='radio-airtime-chart-2'] .recharts-surface"], ["dur", 2400]]
+  },
+  {
+    "tr": "Cihazın gönderdiği her mesaj buluttaki kayıtla karşılaştırılır, uyuşmayanlar FAIL olarak işaretlenir.",
+    "en": "Every message from the device is checked against the cloud record, and the ones that differ are marked FAIL.",
+    "yap": [["tik", "[data-testid='topbar-nav-cloud']"], ["tik", "button[aria-haspopup='listbox']"], ["tik", "li[role='option']:nth-child(2) button"], ["dur", 1000], ["tik", "[data-verify-filter='fail']"], ["dur", 500]]
+  },
+  {
+    "tr": "Fark alan alan görünür: bulut kanal genişliğini 80 MHz yazmış, cihaz 160 MHz göndermiş.",
+    "en": "The difference shows field by field: the cloud recorded a channel width of 80 MHz, the device sent 160 MHz.",
+    "yap": [["tik", "[data-testid='cloud-verify-analyze']:not([disabled])"], ["dur", 1300], ["tik", "[data-testid='cloud-event-row'][data-status='mismatch'] summary"], ["uzerine", "[data-testid='cloud-event-row'][data-status='mismatch'] [data-field-match='false']"], ["dur", 2000]]
+  },
+  {
+    "tr": "Tarayıcıdan alınan bir kayıt yüklenince hangi bulut isteğinin hata verdiği ortaya çıkar.",
+    "en": "A recording from the browser shows which requests to the cloud failed.",
+    "yap": [["tik", "[data-testid='topbar-nav-apihealth']"], ["dur", 300], ["tik", "[data-testid='api-health-example']"], ["dur", 1000], ["uzerine", "[data-testid='api-health-fail-stat']"], ["dur", 1700]]
+  }
+]

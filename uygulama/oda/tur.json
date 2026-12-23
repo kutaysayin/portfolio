@@ -1,0 +1,37 @@
+[
+  {
+    "tr": "Kapalı bir Wi-Fi test odasının durumu: çalışan test, anlık hız ve bağlı cihaz tek ekranda.",
+    "en": "The state of a shielded Wi-Fi test chamber: the running test, the live speed and the connected device on one screen.",
+    "yap": [["tik", ".side a[data-screen=status]"], ["uzerine", "#st_banner"], ["dur", 2000], ["uzerine", "#st_chart"], ["dur", 2200]]
+  },
+  {
+    "tr": "Testler listeden seçilip sıraya eklenir, oda boşaldıkça sırayla kendiliğinden başlar.",
+    "en": "Tests are picked from a list and added to the queue, and each one starts on its own when the chamber is free.",
+    "yap": [["tik", ".side a[data-screen=queue]"], ["dur", 350], ["tik", "#content button[onclick*=add_test]"], ["dur", 250], ["yaz", "#q_filter", "mlo"], ["dur", 450], ["tik", "#q_add"], ["dur", 150], ["kaydir", "#queue_body tr:last-child"], ["uzerine", "#queue_body tr:last-child"], ["dur", 750]]
+  },
+  {
+    "tr": "Deneme cihazı seçilen Wi-Fi sürümüyle ağa bağlanır, Wi-Fi 7 burada iki bandı aynı anda kullanır.",
+    "en": "The test device joins the network with the chosen Wi-Fi version, and Wi-Fi 7 uses two bands at the same time here.",
+    "yap": [["kaydir", ".side a[data-screen=client]"], ["tik", ".side a[data-screen=client]"], ["dur", 250], ["sec", "#cl_protocol", "11be (MLO on)"], ["sec", "#cl_bandwidth", "160 MHz"], ["tik", "#cl_connect"], ["uzerine", "#link_table"], ["dur", 2100]]
+  },
+  {
+    "tr": "Zayıflatıcılar sinyali kısar, cihaz yerinden oynamadan uzağa taşınmış gibi olur.",
+    "en": "The attenuators weaken the signal, as if the device were carried further away without moving it.",
+    "yap": [["tik", ".side a[data-screen=instruments]"], ["dur", 350], ["sur", ".atten[data-atten=QA-A] input[type=range][data-ch='1']", 30], ["yaz", ".atten[data-atten=QA-A] input.num[data-ch='2']", "30"], ["yaz", ".atten[data-atten=QA-A] input.num[data-ch='3']", "30"], ["yaz", ".atten[data-atten=QA-A] input.num[data-ch='4']", "30"], ["dur", 900]]
+  },
+  {
+    "tr": "Döner tabla cihazı istenen açıya çevirir, çünkü sinyal cihazın yönüne göre değişir.",
+    "en": "The turntable turns the device to a chosen angle, because the signal changes with direction.",
+    "yap": [["kaydir", "#tt_rotate"], ["yaz", "#tt_angle", "120"], ["tik", "#tt_rotate"], ["uzerine", "#tt_state"], ["dur", 3600]]
+  },
+  {
+    "tr": "İki değişikliğin etkisi hız grafiğinde ve sinyal değerinde hemen görülür.",
+    "en": "The effect of both changes shows up right away in the speed chart and in the signal value.",
+    "yap": [["kaydir", ".side a[data-screen=status]"], ["tik", ".side a[data-screen=status]"], ["dur", 400], ["uzerine", "#st_chart"], ["dur", 2000], ["uzerine", "#st_link_rssi"], ["dur", 1100]]
+  },
+  {
+    "tr": "Geçmiş testler sonucuna göre filtrelenir, burada yalnız başarısız olanlar görünüyor.",
+    "en": "Past tests can be filtered by result, and only the failed ones are shown here.",
+    "yap": [["tik", ".side a[data-screen=history]"], ["dur", 900], ["sec", "#h_status", "error"], ["dur", 900], ["uzerine", "#history_body .b-bad"], ["dur", 2600]]
+  }
+]

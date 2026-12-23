@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RefTest Studio</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Crect width='20' height='20' rx='5' fill='%23000098'/%3E%3Ccircle cx='10' cy='10' r='3.5' fill='%23f4951b'/%3E%3C/svg%3E">
+<link rel="preload" href="font/plex-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="stil.css">
+<script src="../demo.js"></script>
+<script src="veri.js"></script>
+</head><body>
+<div class="topbar">
+  <div class="logo"><span class="dot"></span> RefTest Studio</div>
+  <div class="meta">
+    <span id="mode_chip" class="badge b-warn">live &middot; mock device</span>
+  </div>
+  <div class="right">
+    <button class="btn small" onclick="toggle_theme()" id="theme_btn">dark theme</button>
+  </div>
+</div>
+
+<div class="layout">
+  <nav class="side">
+    <div class="group">runs</div>
+    <a href="#" class="active" data-screen="status">Status</a>
+    <a href="#" data-screen="queue">Queue &amp; Runs</a>
+    <a href="#" data-screen="history">History</a>
+    <div class="group">live control</div>
+    <a href="#" data-screen="pairs">Traffic Pairs</a>
+    <a href="#" data-screen="client">Wireless Client</a>
+    <a href="#" data-screen="instruments">Instruments</a>
+    <div class="group">results</div>
+    <a href="#" data-screen="avro">Avro / Cloud</a>
+    <div class="group">setup</div>
+    <a href="#" data-screen="setup">Setup Configs</a>
+  </nav>
+  <main class="content" id="content"></main>
+</div>
+
+<div class="overlay" id="overlay"><div class="modal" id="modal"></div></div>
+<div id="toast" class="toast" hidden></div>
+<script src="uygulama.js"></script>
+</body></html>

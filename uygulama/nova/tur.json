@@ -1,0 +1,182 @@
+[
+ {
+  "tr": "Yeni bir test koşumu için bir ad ve çalışacak testlerin listesi yeterli.",
+  "en": "A new test run needs only a name and the list of suites to run.",
+  "yap": [
+   [
+    "tik",
+    "#x-name"
+   ],
+   [
+    "yaz",
+    "#x-name",
+    "Evening check"
+   ],
+   [
+    "yaz",
+    "#x-items",
+    "Nova v4.1.0-beta3-coverage\nNova v4.1.0-beta3-roaming"
+   ],
+   [
+    "dur",
+    300
+   ]
+  ]
+ },
+ {
+  "tr": "Onaydan sonra başlatma ekranı kurulumu, cihazları ve listeyi gözden geçirir.",
+  "en": "After a confirmation the launch screen goes through the setup, the devices and the list.",
+  "yap": [
+   [
+    "tik",
+    "#x-go"
+   ],
+   [
+    "dur",
+    350
+   ],
+   [
+    "tik",
+    "#dlg-ok"
+   ],
+   [
+    "dur",
+    4700
+   ]
+  ]
+ },
+ {
+  "tr": "Koşum geçmişte görünür, sonuçlar testler bittikçe tek tek gelir.",
+  "en": "The run appears in the history and its results come in one by one.",
+  "yap": [
+   [
+    "dur",
+    500
+   ],
+   [
+    "uzerine",
+    "#hist a[href*=\"evening-check\"]"
+   ],
+   [
+    "dur",
+    200
+   ],
+   [
+    "tik",
+    "#hist a[href*=\"evening-check\"]"
+   ],
+   [
+    "dur",
+    3300
+   ]
+  ]
+ },
+ {
+  "tr": "Bitmiş bu koşumda 60 test var. Tek tıkla yalnızca başarısız olanlar kalır.",
+  "en": "This finished run has 60 cases. One click keeps only the failed ones.",
+  "yap": [
+   [
+    "tik",
+    ".nav a[data-v=\"history\"]"
+   ],
+   [
+    "dur",
+    300
+   ],
+   [
+    "tik",
+    "#hist a[href*=\"beta-3-acceptance\"]"
+   ],
+   [
+    "dur",
+    700
+   ],
+   [
+    "tik",
+    "[data-act=\"chip\"][data-s=\"FAIL\"]"
+   ],
+   [
+    "dur",
+    1300
+   ]
+  ]
+ },
+ {
+  "tr": "Her hatanın nedeni, bunu gösteren log satırları ve yapay zekâ önerisi bir arada durur.",
+  "en": "Every failure comes with its reason, the log lines that prove it and an AI suggestion.",
+  "yap": [
+   [
+    "tik",
+    "a[data-k*=\"THR-03\"]"
+   ],
+   [
+    "dur",
+    2600
+   ],
+   [
+    "kaydir",
+    ".ai-box"
+   ],
+   [
+    "dur",
+    2300
+   ]
+  ]
+ },
+ {
+  "tr": "Araç, web portalını da kendi kendine dener. Sayfaları nasıl gezdiği canlı izlenir.",
+  "en": "The tool also tests the web portal by itself, and you can watch it live.",
+  "yap": [
+   [
+    "tik",
+    "#p-close"
+   ],
+   [
+    "dur",
+    250
+   ],
+   [
+    "tik",
+    ".nav a[data-v=\"uitest\"]"
+   ],
+   [
+    "dur",
+    500
+   ],
+   [
+    "tik",
+    "[data-act=\"watch\"]"
+   ],
+   [
+    "dur",
+    2600
+   ]
+  ]
+ },
+ {
+  "tr": "Bozuk bulduğu sayfayı adımları, videosu ve ekran görüntüsüyle bildirir.",
+  "en": "A broken page is reported with its steps, a video and a screenshot.",
+  "yap": [
+   [
+    "tik",
+    "#lv-x"
+   ],
+   [
+    "tik",
+    "a[data-k*=\"test_saved_view_loads\"]"
+   ],
+   [
+    "dur",
+    1500
+   ],
+   [
+    "kaydir",
+    ".shot"
+   ],
+   [
+    "dur",
+    2400
+   ]
+  ]
+ }
+]
