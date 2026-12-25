@@ -215,8 +215,8 @@ YIL = [
     ("forum", ("Psikoloji destek forumu", "Psychology support forum"), "2025-12", "2025-12", False),
     ("kadronet", ("KadroNet sitesi", "KadroNet website"), "2025-12", "2026-01", False),
     ("sarki", ("The Hand of the Void", "The Hand of the Void"), "2026-01", "2026-01", False),
+    ("zekatomi", ("ZekaTomi öğrenme platformu", "ZekaTomi learning platform"), "2026-02", "2026-12", False),
     ("dernek", ("Dernek platformu", "Association platform"), "2026-04", "2026-04", False),
-    ("zekatomi", ("ZekaTomi öğrenme platformu", "ZekaTomi learning platform"), "2026-04", "2026-12", False),
     ("panel", ("Cihaz izleme paneli", "Device monitoring dashboard"), "2026-05", "2026-12", True),
     ("bulut", ("Orbit testleri, bulut verisiyle", "Orbit tests on cloud data"), "2026-07", "2026-11", True),
     ("gece", ("Wi-Fi 7 gece testleri", "Nightly Wi-Fi 7 tests"), "2026-09", "2026-12", True),
@@ -329,12 +329,12 @@ WEB = [
     {
         "id": "zekatomi",
         "ad": ("ZekaTomi öğrenme platformu", "ZekaTomi learning platform"),
-        "tarih": ("Nisan 2026 – sürüyor", "April 2026 – present"),
+        "tarih": ("Şubat 2026 – sürüyor", "February 2026 – present"),
         "durum": ("Canlıda", "Live"),
         "url": "https://zekatomi.com",
         "metin": (
-            "İlkokul ve ortaokul öğrencilerinin ders çalıştığı, velilerin de gelişimi izlediği, yapay zekâ destekli öğrenme platformu. Proje ortağıyım. Yazılımını nisanda ben başlattım ve kodun büyük bölümünü yazdım, temmuzdan beri ikinci bir geliştiriciyle sürdürüyoruz.",
-            "A learning platform with AI support, where primary and middle school students study and parents follow their progress. I am a partner in the project. I started its software in April and wrote most of the code; since July I have been working on it with a second developer. The interface is in Turkish.",
+            "İlkokul ve ortaokul öğrencilerinin ders çalıştığı, velilerin de gelişimi izlediği, yapay zekâ destekli öğrenme platformu. Lacivert Bilişim’e şubatta stajyer olarak girdim, nisanda proje ortağı oldum. Yazılımını ben başlattım ve kodun büyük bölümünü yazdım, temmuzdan beri ikinci bir geliştiriciyle sürdürüyoruz.",
+            "A learning platform with AI support, where primary and middle school students study and parents follow their progress. I joined Lacivert Bilişim as an intern in February and became a partner in the project in April. I started its software and wrote most of the code; since July I have been working on it with a second developer. The interface is in Turkish.",
         ),
         "maddeler": [
             ("Hareketli ve seslendirilmiş konu anlatımı, yanlış yapılan bölümün yeniden anlatımı", "Animated lessons with narration, and a second explanation of the parts a student got wrong"),
