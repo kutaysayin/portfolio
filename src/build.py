@@ -173,7 +173,7 @@ class Sayfa:
             "sameAs": [I.LINKEDIN, I.GITHUB],
         }
         diger = ("en", "tr")[s.d]
-        menu = "".join(f'<a href="#{k}">{s.t("menu_" + ad)}</a>' for k, ad in (("airties", "airties"), ("web", "web"), ("diger", "diger"), ("yetkinlikler", "yetkinlik"), ("hakkimda", "hakkimda"), ("iletisim", "iletisim")))
+        menu = "".join(f'<a href="#{k}">{s.t("menu_" + ad)}</a>' for k, ad in (("airties", "airties"), ("web", "web"), ("diger", "diger"), ("yetkinlikler", "yetkinlik"), ("yapay-zeka", "yz"), ("hakkimda", "hakkimda"), ("iletisim", "iletisim")))
         return f"""<!doctype html>
 <html lang="{('tr', 'en')[s.d]}">
 <head>
@@ -397,14 +397,31 @@ class Sayfa:
 </section>
 """
 
+    def yapay_zeka(s):
+        kutu = lambda k: f'<div class="kutu"><b>{s.x(k[0])}</b><span>{s.x(k[1])}</span></div>'
+        hat = lambda yol: '<svg class="hatlar" viewBox="0 0 800 100" preserveAspectRatio="none" aria-hidden="true">' + "".join(f'<path d="{yol(x)}"/>' for x in (100, 300, 500, 700)) + "</svg>"
+        yonetici, *gorev, ben = I.YZ_EKIP
+        modeller = f'<span class="gorunmez">{s.t("yz_model")}: </span>' + "".join(f"<span>{s.x(a)}</span>" for a in I.YZ_MODEL)
+        return f"""<section class="yz" id="yapay-zeka">
+<div class="sar">
+<div class="bolum-bas belir"><h2>{s.t('yz_baslik')}</h2><div><p>{s.t('yz_giris')}</p><p class="not">{s.t('yz_ajan')}</p><p class="tekno">{modeller}</p></div></div>
+<ol class="ekip belir">
+<li class="yonetici">{kutu(yonetici)}{hat(lambda x: f"M400 0C400 58 {x} 42 {x} 100")}</li>
+<li><ul class="gorevler">{"".join(f"<li>{kutu(k)}</li>" for k in gorev)}</ul></li>
+<li class="ben">{hat(lambda x: f"M{x} 0C{x} 58 400 42 400 100")}{kutu(ben)}</li>
+</ol>
+<div class="nasil belir">{"".join(f"<div><h3>{s.x(a)}</h3><p>{s.x(b)}</p></div>" for a, b in I.YZ_NASIL)}</div>
+<p class="yz-son belir">{s.t('yz_son')}</p>
+</div>
+</section>
+"""
+
     def hakkimda(s):
         return f"""<section class="hakkimda" id="hakkimda">
 <div class="sar">
 <div class="belir"><h2>{s.t('hakkimda_baslik')}</h2>
 <p class="buyuk">{s.t('hakkimda_1')}</p>
-<p>{s.t('hakkimda_2')}</p>
-<h3>{s.t('yz_baslik')}</h3>
-<p>{s.t('yz_metin')}</p></div>
+<p>{s.t('hakkimda_2')}</p></div>
 <dl class="belir">
 <div><dt>{s.t('deneyim_baslik')}</dt><dd><b>{s.t('deneyim_1')}</b>{s.t('deneyim_2')}<br>{s.t('deneyim_3')}</dd></div>
 <div><dt>{s.t('egitim_baslik')}</dt><dd><b>{s.t('egitim_1')}</b>{s.t('egitim_2')}<br>{s.t('egitim_3')}</dd></div>
@@ -445,7 +462,7 @@ class Sayfa:
 """
 
     def uret(s):
-        return s.bas() + bolunmez(s.giris() + s.yil() + s.airties() + s.web() + s.diger() + s.yaratici() + s.yetkinlik() + s.hakkimda() + s.son())
+        return s.bas() + bolunmez(s.giris() + s.yil() + s.airties() + s.web() + s.diger() + s.yaratici() + s.yetkinlik() + s.yapay_zeka() + s.hakkimda() + s.son())
 
 
 def kontrol():

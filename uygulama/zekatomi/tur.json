@@ -2,17 +2,17 @@
   {
     "tr": "Öğrenci, LGS’ye hazırlanan öğrenci ve veli ayrı kapılardan girer, her biri kendi ekranını görür.",
     "en": "Students, students preparing for the high school entrance exam (LGS) and parents sign in separately, and each sees their own screens.",
-    "yap": [["dur", 900], ["uzerine", "a.portal-card-veli"], ["dur", 500], ["uzerine", "a.portal-card-lgs"], ["dur", 500], ["tik", "a.portal-card-ortaokul-ogrenci"], ["dur", 700], ["tik", "button.portal-form-submit"]]
+    "yap": [["dur", 700], ["uzerine", "a.portal-card-veli"], ["dur", 500], ["uzerine", "a.portal-card-lgs"], ["dur", 500], ["tik", "a.portal-card-ortaokul-ogrenci"], ["dur", 500], ["tik", "button.portal-form-submit"]]
   },
   {
-    "tr": "Öğrenci dersini seçer. Demoda her dersten bir konu açık, ötekiler kilitli.",
-    "en": "The student picks a subject. In this demo one topic per subject is open and the rest are locked.",
-    "yap": [["dur", 900], ["tik", "article.ders-card[aria-label^='Fen']"], ["dur", 900], ["uzerine", "article.bolum-arcade-card[aria-label$='demoda kapalı']"], ["dur", 1100], ["tik", "article.bolum-arcade-card.card-bouncy-highlight"], ["dur", 500]]
+    "tr": "Öğrenci dersini seçer. Demoda beş konu açık, ötekiler kilitli.",
+    "en": "The student picks a subject. Five topics are open in this demo, the rest are locked.",
+    "yap": [["dur", 700], ["tik", "article.ders-card[aria-label^='Matematik']"], ["dur", 800], ["uzerine", "article.bolum-arcade-card[aria-label$='demoda kapalı']"], ["dur", 1100], ["tik", "article.bolum-arcade-card.card-bouncy-highlight"], ["dur", 300]]
   },
   {
-    "tr": "Konular hareketli slaytlarla anlatılır, altındaki metin slaytla birlikte ilerler.",
-    "en": "Topics are taught with animated slides, and the text below follows along.",
-    "yap": [["dur", 900], ["tik", ".ots-topbar-counter"], ["tik", "button[aria-label^='Slayt 3 —']"], ["dur", 4500]]
+    "tr": "Konular resimli ve seslendirilmiş slaytlarla anlatılır, öğrenci arada tahmin yapar, soru çözer.",
+    "en": "Topics are taught with illustrated, narrated slides. Along the way, students make predictions and answer questions.",
+    "yap": [["dur", 200], ["tik", ".ots-topbar-counter"], ["tik", "button[aria-label^='Slayt 3 —']"], ["dur", 1500], ["tik", ".ots-topbar-counter"], ["tik", "button[aria-label$='— Tahmin Et']"], ["dur", 400], ["tik", ".ots-th-btn:nth-child(1)"], ["dur", 1400]]
   },
   {
     "tr": "Testte yanlış yapılan yerler Tekrar Defteri’ne düşer, yalnız o bölüm yeniden anlatılır.",

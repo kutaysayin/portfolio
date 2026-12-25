@@ -8,7 +8,7 @@ Projelerin çoğu sayfanın içinde çalışır. Ziyaretçi ekran görüntüsün
 |---|---|
 | Cihaz izleme paneli, Nova test aracı, Wi-Fi test odası paneli | Gerçek arayüz, uydurma veri |
 | Wi-Fi 7 gece testleri, Orbit bulut çevirisi | Kendi ekranları olmadığı için çalışan örnekler |
-| ZekaTomi öğrenme platformu | Gerçek arayüz, uydurma hesaplar; her dersten bir konu açık, yapay zekâ kapalı |
+| ZekaTomi öğrenme platformu | Gerçek arayüz, uydurma hesaplar; beş ders açık, yapay zekâ kapalı |
 | Dernek platformu, KadroNet | Canlı sitenin kendisi, masaüstü ve telefon görünümüyle |
 | Restoran sistemi, destek forumu | Aynı akışların tarayıcıda yeniden yazılmış hâli |
 | Uzay istasyonu veritabanı | Tıklanabilir şema ve tarayıcıda gerçekten koşan SQL |

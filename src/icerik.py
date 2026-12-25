@@ -31,6 +31,7 @@ M = {
     "menu_web": ("Web projeleri", "Web projects"),
     "menu_diger": ("Diğer projeler", "More projects"),
     "menu_yetkinlik": ("Yetkinlikler", "Skills"),
+    "menu_yz": ("Yapay zekâ", "AI"),
     "menu_hakkimda": ("Hakkımda", "About"),
     "menu_iletisim": ("İletişim", "Contact"),
     "dil_etiket": ("English version", "Türkçe sürüm"),
@@ -93,8 +94,8 @@ M = {
         "All three are live, and you can explore them right here. The association platform and KadroNet are the live sites themselves, so you can also see how they look on a phone.",
     ),
     "web_not": (
-        "ZekaTomi burada gerçek arayüzüyle ama uydurma hesaplarla açılır. Her dersten bir konu ve birkaç LGS testi açık, ötekiler görünür ama kilitli. Yapay zekâ demoda kapalı.",
-        "ZekaTomi opens here with its real interface and made-up accounts. One topic per subject and a few exam practice tests are open; the rest are visible but locked. The AI is turned off in the demo.",
+        "ZekaTomi burada gerçek arayüzüyle ama uydurma hesaplarla açılır. Resimli ve sesli beş ders ile birkaç LGS testi açık, ötekiler görünür ama kilitli. Yapay zekâ demoda kapalı.",
+        "ZekaTomi opens here with its real interface and made-up accounts. Five illustrated, narrated lessons and a few exam practice tests are open; the rest are visible but locked. The AI is turned off in the demo.",
     ),
     "ekranlar": ("Ekran görüntüleri", "Screenshots"),
 
@@ -119,6 +120,22 @@ M = {
     "yetkinlik_sec": ("Seçili", "Selected"),
     "yetkinlik_diger": ("Bunların dışında", "Also"),
 
+    # --- yapay zekâ (modeller, ajan ekibi ve açıklamalar aşağıda YZ_ listelerinde) ---
+    "yz_baslik": ("Yapay zekâ ile nasıl çalışıyorum", "How I work with AI"),
+    "yz_giris": (
+        "2022’den beri neredeyse her gün yapay zekâ kullanıyorum. Yeni bir model çıktığında hemen deniyor, hangi işte iyi olduğunu kullanarak öğreniyorum. Bugün tek bir modelle değil, yönettiğim bir ajan ekibiyle çalışıyorum.",
+        "I have used AI almost every day since 2022. When a new model comes out, I try it right away and learn what it is good at by using it. Today I do not rely on a single model. I run a team of agents.",
+    ),
+    "yz_ajan": (
+        "Ajan, kendisine verilen görevi adım adım yürüten yapay zekâdır. Her birinin işi ve sınırı bellidir.",
+        "An agent is an AI that carries out a task step by step. Each one has its own job and its own limits.",
+    ),
+    "yz_model": ("Kullandığım modeller", "Models I use"),
+    "yz_son": (
+        "Aynı araçlar herkesin elinde. Farkı, işi nasıl böldüğüm ve sonucu nasıl denetlediğim yaratıyor: günler sürecek bir işi saatler içinde tamamlayabiliyorum.",
+        "Everyone has the same tools. What makes the difference is how I split the work and check the result: I can finish in hours what would take days.",
+    ),
+
     # --- hakkımda ---
     "hakkimda_baslik": ("Hakkımda", "About me"),
     "hakkimda_1": (
@@ -130,11 +147,6 @@ M = {
         "Coming from Radio and Television, I also know video editing and Photoshop. How a screen looks matters to me as much as how it works.",
     ),
     "js_yok": ("Bu örnek JavaScript ile çalışır.", "This example needs JavaScript."),
-    "yz_baslik": ("Yapay zekâ ile nasıl çalışıyorum", "How I work with AI"),
-    "yz_metin": (
-        "Yapay zekâyı işi benim yerime yapan bir şey olarak değil, araştırma, prototip ve otomasyonda kullandığım bir araç olarak görüyorum. Claude Code’u kendi kurduğum bir düzenle kullanıyorum: projeye özel ajanlar, riskli komutu durduran kontroller ve kabul testleri önceden yazılmış iş emirleri. Yazdığı kodu testten ve ikinci bir denetimden geçirmeden teslim etmiyorum.",
-        "I treat AI as a tool for research, prototyping and automation, not as something that does the job for me. I use Claude Code with a setup I built myself: project-specific agents, checks that stop risky commands, and work orders with acceptance tests written in advance. I never deliver code it wrote without tests and a second review.",
-    ),
     "egitim_baslik": ("Eğitim", "Education"),
     "egitim_1": ("İzmir Ekonomi Üniversitesi", "İzmir University of Economics"),
     "egitim_2": ("Bilgisayar Programcılığı, ön lisans", "Computer Programming, associate degree"),
@@ -169,6 +181,30 @@ M = {
     "teknolojiler": ("Teknolojiler", "Technologies"),
     "buyut": ("Büyüt", "Enlarge"),
 }
+
+# Yapay zekâ bölümü. Ekipte ilk kutu yönetici, son kutu Kutay, aradakiler görevlerdir.
+YZ_MODEL = ["Claude", "Gemini", "ChatGPT", ("Kendi modellerim", "My own models")]
+YZ_EKIP = [
+    (("Proje yöneticisi ajan", "Project manager agent"),
+     ("İşi parçalara böler. Kimin hangi dosyada, hangi sırayla çalışacağını belirler; bu yüzden ajanlar çakışmaz.", "Splits the job into parts and decides who works on which files, and in what order. That is why the agents never clash.")),
+    (("Okuma", "Reading"), ("Kodu ve belgeleri tarar, gerekeni özetler.", "Goes through the code and documents and sums up what matters.")),
+    (("Yazma", "Writing"), ("Kendine ayrılan bölümün kodunu ve testini yazar.", "Writes the code and the tests for the part it was given.")),
+    (("Denetim", "Review"), ("Yazılanı ayrı bir model baştan inceler.", "A separate model checks the work from scratch.")),
+    (("Güvenlik", "Security"), ("Açıkları, sızıntıları ve yetki hatalarını ayrı bir model arar.", "A separate model looks for vulnerabilities, leaks and permission errors.")),
+    (("Son karar bende", "The final call is mine"),
+     ("Testten geçmeyen iş yöneticiye geri döner. Neyin teslim edileceğine ben karar veririm.", "Work that fails its tests goes back to the manager. I decide what is ready to deliver.")),
+]
+YZ_NASIL = [
+    (("İşe göre model", "The right model for the job"),
+     ("Claude, Gemini ve ChatGPT modellerini birlikte kullanıyorum. Okuma, yazma, denetim ve güvenlik farklı modellere gidiyor; bazı Gemini modelleri alt ajan olarak çalışıyor. Kendi geliştirdiğim modeller de var.",
+      "I use Claude, Gemini and ChatGPT models together. Reading, writing, review and security go to different models, and some Gemini models work as sub-agents. I also use models I built myself.")),
+    (("Projeye göre ekip", "A team for every project"),
+     ("Her projenin kendi ajanları ve skill dosyaları var. Skill dosyası, ajana o projenin kurallarını öğreten yönergedir. ZekaTomi için 14 ajan ve 6 skill dosyası yazdım.",
+      "Every project has its own agents and skill files. A skill file is a set of instructions that teaches an agent the rules of that project. For ZekaTomi I wrote 14 agents and 6 skill files.")),
+    (("Denetimsiz teslim yok", "Nothing ships unchecked"),
+     ("Riskli komutlar çalışmadan durdurulur. Kodu yazan model kendi işini denetlemez. Testten ve ikinci bir denetimden geçmeyen kodu teslim etmiyorum.",
+      "Risky commands are stopped before they run. The model that writes the code never reviews it. I do not deliver code until it has passed its tests and a second review.")),
+]
 
 # Yıl çizelgesi: ilk ve son ay. Daha eski ya da daha yeni bir proje eklenirse buradan uzatılır.
 CIZELGE = ("2025-12", "2026-12")
@@ -307,7 +343,7 @@ WEB = [
         ],
         "tekno": ["React", "TypeScript", "Node.js", "Express", "PostgreSQL", "Framer Motion", "OpenAI API", "Gemini API", "ElevenLabs", "Playwright", "Vitest"],
         "kareler": [
-            ("uygulama/zekatomi/ekran-1.webp", ("Konu anlatımında çizim hareket eder, metin altında ilerler.", "In a lesson the drawing moves and the text follows below.")),
+            ("uygulama/zekatomi/ekran-1.webp", ("Konu resimli ve sesli slaytlarla anlatılır, metin altında ilerler.", "Lessons use illustrated, narrated slides, and the text follows below.")),
             ("uygulama/zekatomi/ekran-2.webp", ("Yanlış cevapta doğru seçenek ve çözümü açılır.", "After a wrong answer, the right option and the solution appear.")),
             ("uygulama/zekatomi/ekran-3.webp", ("Öğrenci deneme netlerinin nasıl değiştiğini görür.", "Students see how their practice exam scores change.")),
             ("uygulama/zekatomi/ekran-4.webp", ("Veli, çocuğun hangi gün ne kadar çalıştığını izler.", "Parents follow how long the child studied each day.")),
