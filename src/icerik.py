@@ -157,7 +157,7 @@ M = {
     "deneyim_3": ("Nisan – Aralık 2026", "April – December 2026"),
     "dil_baslik": ("Diller", "Languages"),
     "dil_1": ("Türkçe, ana dil", "Turkish, native"),
-    "dil_2": ("İngilizce, B1", "English, B1"),
+    "dil_2": ("İngilizce, B2", "English, B2"),
 
     # --- iletişim ---
     "iletisim_baslik": ("Birlikte çalışmak isterseniz", "If you would like to work together"),
