@@ -69,8 +69,8 @@ M = {
         "Airties provides home Wi-Fi solutions to internet operators in more than 25 countries. I worked in the Customer Assurance team from April to December 2026. After my compulsory internship I stayed on at the company’s offer, until the end of the legal internship period.",
     ),
     "airties_not": (
-        "İlk üç uygulama gerçek arayüzüyle burada, tıklayıp gezebilirsiniz. İçlerindeki bütün veriler uydurmadır. Gece testleri ile bulut çevirisinin kendi ekranı olmadığı için onları çalışan örneklerle anlattım.",
-        "The first three applications are here with their real interface, so you can click through them. All the data inside is made up. The nightly tests and the cloud conversion have no screen of their own, so working examples explain them.",
+        "İlk üç uygulama gerçek arayüzüyle burada, tıklayıp gezebilirsiniz. Tasarımları ve ön yüzleri tamamen bana ait. İçlerindeki bütün veriler uydurmadır. Gece testleri ile bulut çevirisinin kendi ekranı olmadığı için onları çalışan örneklerle anlattım.",
+        "The first three applications are here with their real interface, so you can click through them. Their design and front end are entirely mine. All the data inside is made up. The nightly tests and the cloud conversion have no screen of their own, so working examples explain them.",
     ),
     "gez": ("Tıklayın ve gezin", "Click and explore"),
     "kendin": ("Kendiniz gezin", "Take over"),
